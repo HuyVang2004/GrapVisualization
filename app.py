@@ -9,6 +9,7 @@ import networkx as nx
 
 
 app = dash.Dash(__name__, external_stylesheets=[dbc.themes.BOOTSTRAP])
+server = app.server
 
 # Khởi tạo các managers
 graph_manager = GraphDataManager()
